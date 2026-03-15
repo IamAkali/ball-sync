@@ -1,0 +1,40 @@
+.ball {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  z-index: 100;
+  will-change: transform;
+}
+
+.ball.ball--local {
+  background: radial-gradient(circle at 30% 30%, #6ee7b7, #10b981, #059669);
+  box-shadow:
+    0 4px 15px rgba(16, 185, 129, 0.4),
+    inset 0 -5px 15px rgba(0, 0, 0, 0.1),
+    inset 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+.ball.ball--remote {
+  background: radial-gradient(circle at 30% 30%, #93c5fd, #3b82f6, #1d4ed8);
+  box-shadow:
+    0 4px 15px rgba(59, 130, 246, 0.4),
+    inset 0 -5px 15px rgba(0, 0, 0, 0.1),
+    inset 0 5px 15px rgba(255, 255, 255, 0.3);
+  cursor: default;
+  pointer-events: none;
+}
+
+.ball--dragging {
+  cursor: grabbing;
+  box-shadow:
+    0 8px 25px rgba(16, 185, 129, 0.5),
+    inset 0 -5px 15px rgba(0, 0, 0, 0.1),
+    inset 0 5px 15px rgba(255, 255, 255, 0.3);
+  transition: box-shadow 0.2s ease;
+}
